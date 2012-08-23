@@ -44,3 +44,6 @@ The OPT record contains two EDNS0 options:
 
 The reply code is set to 0 (no error).
 In addition the response contains an DNS Update Lease EDNS0 option which contains the actually granted lease time.
+
+# TTL/Lease time values
+TODO
