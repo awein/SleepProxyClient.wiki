@@ -46,7 +46,7 @@ The reply code is set to 0 (no error).
 In addition the response contains an DNS Update Lease EDNS0 option which contains the actually granted lease time.
 
 # Resource Record TTL Values
-Section 11 (Resource Record TTL Values and Cache Coherency) of [draft-cheshire-dnsext-multicastdns-07](http://tools.ietf.org/html/draft-cheshire-dnsext-multicastdns-08#section-11) tells us:
+Section 11 (Resource Record TTL Values and Cache Coherency) of [draft-cheshire-dnsext-multicastdns](http://tools.ietf.org/html/draft-cheshire-dnsext-multicastdns-08#section-11) tells us:
 
 
 >    As a general rule, the recommended TTL value for Multicast DNS
