@@ -7,7 +7,8 @@
 
 ## Links
 
-* [Understanding Sleep Proxy Service](http://stuartcheshire.org/SleepProxy/index.html)
+* [Bonjour’s DNS-Based Service Discovery](http://www.ietf.org/old/2009/proceedings/09mar/slides/apparea-7.pdf): Presentation. Introduction to mDNS Service Discovery
+* [Understanding Sleep Proxy Service](http://stuartcheshire.org/SleepProxy/index.html): How to activate an Sleep Proxy Server on OS X and introduction to Sleep Proxy Server/Client
 * [About Wake on Demand](http://support.apple.com/kb/HT3774)
 * [Bonjour Sleep Proxy](http://en.wikipedia.org/wiki/Bonjour_Sleep_Proxy)
 * [mDNSResponder source code](http://www.opensource.apple.com/source/mDNSResponder)
