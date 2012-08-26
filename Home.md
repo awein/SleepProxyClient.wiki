@@ -12,4 +12,4 @@
 * [About Wake on Demand](http://support.apple.com/kb/HT3774)
 * [Bonjour Sleep Proxy](http://en.wikipedia.org/wiki/Bonjour_Sleep_Proxy)
 * [mDNSResponder source code](http://www.opensource.apple.com/source/mDNSResponder)
-* [mDNS Multicast draft (Version 8)](http://tools.ietf.org/html/draft-cheshire-dnsext-multicastdns-08): See section 17 (Multicast DNS and Power Management) for Sleep Proxy details
+* [mDNS Multicast draft (Version 8)](http://tools.ietf.org/html/draft-cheshire-dnsext-multicastdns-08#section-17): See section 17 (Multicast DNS and Power Management) for Sleep Proxy details
