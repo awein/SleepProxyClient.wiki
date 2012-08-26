@@ -1,7 +1,7 @@
 ## Documentation
 
-[[The protocol]] describes the protocol to register services with a Sleep Proxy Server
-
+[[The protocol]] describes the protocol to register services with a Sleep Proxy Server  
+[[Sleep Proxy Property Encoding]] describes the number prefix format of `_sleep-proxy._tcp` announcements
 
 
 
