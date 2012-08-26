@@ -46,10 +46,10 @@ The reply code is set to 0 (no error).
 In addition the response contains an DNS Update Lease EDNS0 option which contains the actually granted lease time.
 
 # Resource Record TTL Values
-Section 11 (Resource Record TTL Values and Cache Coherency) of [draft-cheshire-dnsext-multicastdns-07](http://tools.ietf.org/html/draft-cheshire-dnsext-multicastdns-07) tells us:
+Section 11 (Resource Record TTL Values and Cache Coherency) of [draft-cheshire-dnsext-multicastdns-07](http://tools.ietf.org/html/draft-cheshire-dnsext-multicastdns-08#section-11) tells us:
 
 
-> As a general rule, the recommended TTL value for Multicast DNS
+>    As a general rule, the recommended TTL value for Multicast DNS
 >    resource records with a host name as the resource record's name
 >    (e.g. A, AAAA, HINFO, etc.) or contained within the resource record's
 >    rdata (e.g. SRV, reverse mapping PTR record, etc.) is 120 seconds.
@@ -70,7 +70,6 @@ Section 11 (Resource Record TTL Values and Cache Coherency) of [draft-cheshire-d
 >    would reduce the lifetime of stale data, but would produce too much
 >    extra traffic on the network. Various techniques are available to
 >    minimize the impact of such stale data.
-
 
 # Lease Time
 The [EDNS0 DNS Update Lease draft](http://files.dns-sd.org/draft-sekar-dns-ul.txt) section 5 (Update Message Format) tells us:
