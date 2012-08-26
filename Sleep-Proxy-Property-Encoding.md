@@ -2,8 +2,6 @@ The content of this site is taken from http://www.opensource.apple.com/source/mD
 
 ***
 
-# Sleep Proxy Server Property Encoding
-
 Sleep Proxy Servers are advertised using a structured service name, consisting of four
 metrics followed by a human-readable name. The metrics assist clients in deciding which
 Sleep Proxy Server(s) to use when multiple are available on the network. Each metric
