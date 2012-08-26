@@ -32,7 +32,7 @@ The following records are present once per service:
 
 ## OPT record
 
-The OPT record contains two EDNS0 options:
+The OPT record contains two [EDNS0](https://tools.ietf.org/html/rfc2671) options:
 
 | EDNS option code | Name | Value | Specification |
 |------------------|------|-------|---------------|
