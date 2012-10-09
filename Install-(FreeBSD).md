@@ -26,7 +26,9 @@ cp 00_sleepproxyclient /usr/share/sleepproxyclient/apm_script.sh
 ```
 
 
-### Register with apmd via `/etc/apmd.conf`
+### Register suspend/resume scripts
+
+* Alternative 1: Via apmd (`/etc/apmd.conf`)
 ```
 ...
 apm_event SUSPENDREQ {
@@ -47,8 +49,30 @@ apm_event STANDBYRESUME {
 ```
 
 
+* Alternative 2: Via `/etc/rc.suspend` and `/etc/rc.resume`   
+  * `/etc/rc.suspend`
+```
+...
+echo $$ 2> /dev/null > /var/run/rc.suspend.pid
+
+#call sleepproxyclient suspend script
+/usr/bin/env bash /usr/share/sleepproxyclient/scripts/apmd.sh suspend
+
+...
+```
+
+  * `/etc/rc.resume`
+```
+...
+
+#call sleepproxyclient resume script
+/usr/bin/env bash /usr/share/sleepproxyclient/scripts/apmd.sh resume
+
+exit 0
+```
+
 ### Suspend your system
-To trigger the scripts setup earlier `apm -z` should be used to suspend the system.   
+To trigger the scripts setup earlier `apm -z` should be used to suspend the system. 
 _Note: This step is untested due to my VM-setup does not support any sleep states_
 
 ### Setup your auto-sleep script   
