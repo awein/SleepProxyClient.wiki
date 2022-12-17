@@ -1,4 +1,4 @@
-The content of this site is taken from http://www.opensource.apple.com/source/mDNSResponder/mDNSResponder-320.5/mDNSCore/mDNSEmbeddedAPI.h
+The content of this site is taken from https://github.com/apple-oss-distributions/mDNSResponder/blob/main/mDNSCore/mDNSEmbeddedAPI.h
 
 ***
 
@@ -7,13 +7,14 @@ metrics followed by a human-readable name. The metrics assist clients in decidin
 Sleep Proxy Server(s) to use when multiple are available on the network. Each metric
 is a two-digit decimal number in the range 10-99. Lower metrics are generally better.
 
-  `AA-BB-CC-DD Name`
+  `AA-BB-CC-DD.FF Name`
 
 Metrics:
 * AA = Intent
 * BB = Portability
 * CC = Marginal Power
 * DD = Total Power
+* FF = Features Supported (Currently TCP Keepalive only)
 
 
 ## Intent Metric
@@ -110,3 +111,8 @@ Higher values indicate higher power consumption. Example values:
 30 =   1 mW  
 60 =   1 W  
 90 =   1 kW  
+
+
+## Features Supported
+
+1 = TCP KeepAlive supported
